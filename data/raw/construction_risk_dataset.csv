@@ -1,0 +1,25 @@
+Risk_Factor,Risk_Severity,Subsystem_Affected,Likelihood_Score,Severity_Score,Estimated_Delay_Days,Impact_Description,Root_Cause,Corrective_Action
+Weather Disturbances,Low,Concrete Pouring Operations,3,2,2,Light rainfall delayed foundation concrete curing.,Unexpected seasonal rainfall,Use temporary weather covers and adjust pouring schedule.
+Weather Disturbances,Low,Material Transportation,2,2,1,Heavy winds slowed cement transportation vehicles.,High wind speeds on transport routes,Reschedule logistics during safer weather windows.
+Weather Disturbances,Low,Roof Installation Unit,3,3,3,Heatwave reduced worker productivity during roof installation.,Extreme daytime temperatures,Implement heat safety breaks and shift work timings.
+Weather Disturbances,Low,Excavation Team,4,2,4,Continuous rainwater accumulation paused excavation work.,Poor site drainage system,Deploy temporary dewatering pumps.
+Weather Disturbances,Low,Steel Assembly Section,2,3,2,Strong winds interrupted tower crane operations.,Unsafe wind conditions for crane lifting,Install wind monitoring systems and safety protocols.
+Weather Disturbances,Low,Concrete Curing Zone,3,2,2,Unexpected humidity affected concrete drying schedules.,High atmospheric moisture levels,Use accelerated curing compounds.
+Weather Disturbances,Low,Exterior Painting Division,2,2,1,Light rain delayed external coating activities.,Unplanned weather fluctuations,Use weather forecasting integration before scheduling.
+Weather Disturbances,Low,Electrical Cabling Operations,3,2,2,Storm conditions halted outdoor electrical installation.,Temporary weather instability,Provide weather-resistant temporary enclosures.
+Structural Defects / Material Failures,Medium,Foundation Engineering Unit,4,4,21,Concrete foundation cracks required structural reassessment.,Improper concrete mix ratio,Conduct quality testing before pouring.
+Structural Defects / Material Failures,Medium,Beam Reinforcement Section,3,5,30,Steel reinforcement misalignment forced beam reconstruction.,Incorrect reinforcement placement,Introduce automated reinforcement verification.
+Structural Defects / Material Failures,Medium,Concrete Quality Monitoring,4,4,18,Low-grade concrete caused slab strength reduction.,Substandard material procurement,Implement supplier quality audits.
+Structural Defects / Material Failures,Medium,Column Construction Team,3,4,25,Column settlement detected during load testing.,Weak soil stabilization process,Perform advanced geotechnical analysis.
+Structural Defects / Material Failures,Medium,Bridge Support Framework,2,5,40,Bridge support beam deformation delayed assembly.,Incorrect load calculations,Use AI-based structural simulation tools.
+Structural Defects / Material Failures,Medium,Precast Installation Unit,3,4,16,Improper precast fitting caused alignment issues.,Measurement inaccuracies during fabrication,Use laser-guided alignment systems.
+Structural Defects / Material Failures,Medium,Wall Construction Division,4,3,14,Brick wall cracks emerged after rapid curing.,Improper moisture management,Apply controlled curing techniques.
+Structural Defects / Material Failures,Medium,Steel Welding Operations,3,4,20,Weld defects failed safety inspection standards.,Poor welding quality control,Deploy ultrasonic weld testing procedures.
+Government Litigation / Legal & Regulatory Issues,High,Land Acquisition Department,2,5,120,Land ownership dispute halted project operations.,Unresolved legal ownership claims,Complete legal verification before acquisition.
+Government Litigation / Legal & Regulatory Issues,High,Environmental Compliance Unit,3,5,180,Environmental clearance violations suspended construction.,Failure to meet pollution control norms,Implement environmental compliance audits.
+Government Litigation / Legal & Regulatory Issues,High,Municipal Approval Authority,2,4,90,Building permit rejection delayed structural approval.,Incomplete regulatory documentation,Automate permit validation workflows.
+Government Litigation / Legal & Regulatory Issues,High,Urban Development Division,3,5,150,Court stay order paused all high-rise development activities.,Violation of zoning regulations,Ensure zoning compliance before planning.
+Government Litigation / Legal & Regulatory Issues,High,Safety Compliance Board,2,5,110,Government safety audit identified major violations.,Failure to follow occupational safety standards,Deploy continuous safety monitoring systems.
+Government Litigation / Legal & Regulatory Issues,High,Labour Regulation Department,3,4,75,Labour law violations triggered legal investigation.,Excessive overtime without compliance,Implement workforce regulation monitoring.
+Government Litigation / Legal & Regulatory Issues,High,Water Resource Authority,2,5,130,Unauthorized groundwater usage halted excavation work.,Missing environmental resource permits,Secure all water usage permissions beforehand.
+Government Litigation / Legal & Regulatory Issues,High,Public Infrastructure Board,3,5,200,Public-interest litigation stopped metro expansion activities.,Citizen complaints regarding environmental impact,Conduct public impact assessments before construction.
